@@ -1010,5 +1010,12 @@
   "rune.settings.devices.removing": "Removing…",
   "rune.settings.devices.removeConfirm.body": "This device will be disconnected immediately and will need to be paired again.",
   "rune.settings.devices.removeConfirm.currentBody": "This is the device you are currently using. Removing it will disconnect this session immediately.",
-  "rune.settings.devices.removeConfirm.legacyBody": "This older client will be disconnected immediately and will need to be paired again."
+  "rune.settings.devices.removeConfirm.legacyBody": "This older client will be disconnected immediately and will need to be paired again.",
+  "rune.command.session.retry": "Retry failed turn",
+  "rune.command.session.retry.description": "Retry the last failed turn without sending a new message",
+  "rune.retry.retrying": "Retrying…",
+  "rune.retry.busy": "Wait for the current turn to finish before retrying.",
+  "rune.retry.reverted": "Clear or finish the staged undo before retrying.",
+  "rune.retry.nothingToRetry": "No failed turn to retry.",
+  "rune.retry.failed": "Couldn't retry turn"
 }
